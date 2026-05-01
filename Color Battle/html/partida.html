@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Battle Master</title>
+    <link rel="icon" href="../images/logoColorBattle.jpg" type="image/jpg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/generico.css">
+    <link rel="stylesheet" href="../css/partida.css">
+</head>
+<header class="cabecera">
+    <div class="marcador">
+        <div>
+            <span id="label-p1">Jugador</span>
+            <span id="puntos-p1">0</span>
+        </div>
+        <div>
+            <span id="label-p2">Rival</span>
+            <span id="puntos-p2">0</span>
+        </div>
+    </div>
+    <div id="marcador-turno">
+        Turno de: <span id="nombre-en-pantalla">---</span>
+    </div>
+</header>
+
+<body>
+    <a id="btn-abrir" class="btn-abrir-ajustes">⚙️</a>
+
+    <div id="tablero-juego">
+
+    </div>
+
+    <aside id="panel-ajustes" class="panel-jugadores">
+
+        <button id="btn-cerrar-ajustes" class="btn-cerrar">✖ Cerrar</button>
+
+        <h2>Ajustes</h2>
+
+        <fieldset class="grupo-identidad">
+            <legend>👤 Jugadores</legend>
+            <div class="opcion">
+                <label for="color-jugador">Color</label>
+                <input type="color" id="color-jugador" value="#e74c3c">
+                <label for="input-nombre-p1">Nombre</label>
+                <input type="text" id="input-nombre-p1" placeholder="Ej: Neo">
+            </div>
+            <div class="opcion-dos">
+                <label for="color-rival">Color</label>
+                <input type="color" id="color-rival" value="#3498db">
+                <label for="input-nombre-p2">Nombre</label>
+                <input type="text" id="input-nombre-p2" placeholder="Ej: Smith">
+            </div>
+        </fieldset>
+
+        <fieldset class="grupo-audio">
+            <legend>🔊 Audio</legend>
+            <div class="opcion-audio">
+                <label for="check-musica">
+                    <input type="checkbox" id="check-musica" checked>Música de fondo
+                </label>
+                <input type="range" id="volumen-musica" min="0" max="100" value="80">
+            </div>
+            <div class="opcion-fx">
+                <label for="check-fx">
+                    <input type="checkbox" id="check-fx" checked>Efectos de sonido (FX)
+                </label>
+                <input type="range" id="volumen-fx" min="0" max="100" value="80">
+            </div>
+        </fieldset>
+
+        <fieldset class="grupo-batalla">
+            <legend>⚔️ Configuración de Partida</legend>
+            <div class="opcion-dificultad">
+                <p>Modo de juego</p>
+                <div class="fila-radio">
+                    <input type="radio" id="modo-1vs1" name="modo-juego" value="1vs1" checked>
+                    <label for="modo-1vs1">Jugador vs Jugador</label>
+                </div>
+                <div class="fila-radio">
+                    <input type="radio" id="modo-ia" name="modo-juego" value="ia">
+                    <label for="modo-ia">Contra la Máquina</label>
+                </div>
+                <select id="nivel-ia">
+                    <option value="ia-facil">Fácil</option>
+                    <option value="ia-medio" selected>Normal</option>
+                    <option value="ia-dificil">Difícil</option>
+                </select>
+            </div>
+            <div class="opcion-dimensiones">
+                <label for="tamano-tablero">Tamaño del tablero</label>
+                <select id="tamano-tablero">
+                    <option value="6">Rápido (6x6)</option>
+                    <option value="8" selected>Clásico (8x8)</option>
+                    <option value="10">Grande (10x10)</option>
+                    <option value="12">Épico (12x12)</option>
+                </select>
+            </div>
+            <button id="btn-nueva-partida" class="btn-principal">🚀 Nueva Partida</button>
+        </fieldset>
+        <button id="btn-guardar-opcion" class="btn-guardar">Guardar</button>
+    </aside>
+    <div id="pantalla-final" class="modal-final oculto">
+        <div class="mensaje-victoria">
+            <h2>¡Fin de la partida! 🏆</h2>
+            <p>El ganador es: <strong id="nombre-ganador"></strong></p> 
+            <button class="btn-reiniciar" onclick="reiniciarJuego()">Volver a jugar</button>
+        </div>
+    </div>
+    <audio id="audio-musica" loop>
+        <source src="../audio/hitslab-gaming-game-minecraft-background-music-278382.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="audio-fx-clic">
+        <source src="../audio/freesound_crunchpixstudio-material-gold-394476.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="../js/ajustes.js"></script>
+    <script src="../js/partida.js"></script>
+</body>
+
+</html>

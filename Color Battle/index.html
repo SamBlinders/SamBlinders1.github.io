@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Battle Master</title>
+    <link rel="icon" href="images/logoColorBattle.jpg" type="image/jpg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/generico.css">
+    <link rel="stylesheet" href="css/partida.css">
+    <link rel="stylesheet" href="css/index.css">
+    
+</head>
+
+<body>
+    <h1 class="titulo-juego">Color Battle Master</h1>
+    <div class="caja-opciones">
+        <div id="menu-principal" class="menu-interno">
+            <h2>Elige tu destino</h2>
+            <p>Adentrate en el mejor simulador de Color Battle</p>
+            <a href="" class="btn-jugar">Jugar partida</a>
+        </div>
+        <div id="menu-secundario" class="menu-interno oculto">
+            <h2>Escoge tu rival</h2>
+            <a href="" class="btn-local">1 vs 1</a>
+            <a href="" class="btn-ia">Juega contra la IA</a>
+            <a href="" class="btn-volver">← Volver</a>
+        </div>
+        <div id="menu-terciario" class="menu-interno oculto">
+            <h2>Nivel de la IA</h2>
+            <a href="" class="btn-facil">Fácil</a>
+            <a href="" class="btn-medio">Medio</a>
+            <a href="" class="btn-dificil">Difícil</a>
+            <a href="" class="btn-volver1">← Volver</a>
+        </div>
+    </div>
+    
+    <a id="btn-abrir" class="btn-abrir-ajustes">⚙️</a>
+
+    <button id="btn-como-jugar" class="boton-tutorial">
+        ¿Cómo jugar?
+    </button>
+    <div id="modal-ayuda" class="modal oculto">
+        <div class="contenido-modal">
+            <h3>Reglas de Color Battle</h3>
+            <p>1. Elige tu nombre y color en ajustes</p>
+            <p>2. Haz clic en una casilla para conquistarla</p>
+            <p>3. Para conseguir más, debes tener casillas rivales entre dos tuyas</p>
+            <p>4. Esto se puede hacer en todas direcciones (Diagonal,Horizontal,Vertical)</p>
+            <p>5. ¡Gana quien tenga más casillas al final!</p>
+            <button id="btn-entendido">¡Entendido!</button>
+        </div>
+    </div>
+    <aside id="panel-ajustes" class="panel-jugadores">
+        <button id="btn-cerrar-ajustes" class="btn-cerrar">✖ Cerrar</button>
+        <h2>Ajustes</h2>
+        <fieldset class="grupo-audio">
+            <legend>🔊 Audio</legend>
+            <div class="opcion-audio">
+                <label for="check-musica">
+                    <input type="checkbox" id="check-musica" checked>Música de fondo
+                </label>
+                <input type="range" id="volumen-musica" min="0" max="100" value="80">
+            </div>
+            <div class="opcion-fx">
+                <label for="check-fx">
+                    <input type="checkbox" id="check-fx" checked>Efectos de sonido (FX)
+                </label>
+                <input type="range" id="volumen-fx" min="0" max="100" value="80">
+            </div>
+        </fieldset>
+    </aside>
+    <audio id="audio-musica" loop>
+        <source src="audio/hitslab-gaming-game-minecraft-background-music-278382.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="audio-fx-clic">
+        <source src="audio/freesound_crunchpixstudio-material-gold-394476.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="js/index.js"></script>
+    <script src="js/ajustes.js"></script>
+</body>
+
+</html>

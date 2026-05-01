@@ -1,0 +1,147 @@
+body{
+    background-image:url("../images/fondoInicio.jpg");
+    background-size: cover;      
+    background-position: center;
+    color: white;
+
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    gap:5%;
+
+}
+
+.titulo-juego{
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 3rem;
+    text-transform: uppercase; 
+    letter-spacing: 5px; 
+    color: #ffffff;
+    
+    text-shadow: 0 0 10px rgba(52, 152, 219, 0.8), 
+                 0 0 20px rgba(142, 68, 173, 0.6);
+}
+
+.caja-opciones > h2,p {
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    letter-spacing: 1px;
+    color: gray;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.8); 
+}
+
+.caja-opciones{
+    background-color:rgba(0, 0, 0, 0.6);
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 10%;
+    border: 2px solid white;
+    text-align: center;
+
+    min-width: 300px;
+    min-height: 250px;
+}
+
+.menu-interno {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+}
+
+.menu-interno h2 {
+    margin-bottom: 10px;
+    color: white;
+}
+
+.caja-opciones a{
+    padding: 2%;
+    border: 1px solid white;
+    border-radius: 5%;
+    text-decoration: none;
+    color: white;
+}
+
+.oculto{
+    display: none !important;
+}
+
+.btn-ajustes-esquina{
+    background-color:rgba(0, 0, 0, 0.6);
+    padding: 0.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 40%;
+    border: 1px solid white;
+    text-align: center;
+
+    position: fixed;
+    top: 2%;
+    right: 20px;
+    z-index: 50;
+}
+
+.modal {
+    position: fixed; 
+    top: 0; 
+    left: 0;
+    width: 100vw; 
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.8); 
+    
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+}
+
+.contenido-modal {
+    background-color: #1a2536; 
+    padding: 2rem;
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/*texto*/
+.contenido-modal h3 {
+    color: #f1c40f; 
+    font-size: 32px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.contenido-modal p {
+    color: #ecf0f1; 
+    line-height: 1.6; 
+    margin-bottom: 10px;
+}
+
+/*BOTONES*/
+.boton-tutorial, #btn-entendido {
+    background-color: #3498db; 
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px; 
+    cursor: pointer; 
+    font-weight: bold;
+    transition: background-color 0.3s ease; 
+}
+
+.boton-tutorial {
+    background: linear-gradient(135deg,#8e44ad, #3498db);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    box-shadow: 0 4px 15px rgba(52, 152, 219, 0.5);
+}
+
+.boton-tutorial:hover, #btn-entendido:hover {
+    background-color: #2980b9; 
+}
+
